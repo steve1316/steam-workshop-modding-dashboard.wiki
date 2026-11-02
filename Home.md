@@ -4,10 +4,10 @@ Welcome! This wiki holds the **per-game guides** for the dashboard. The [README]
 
 ## 🎮 Supported games
 
-| | Game | URL slug | Source → Target | Guide |
-| :---: | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/steve1316/steam-workshop-modding-dashboard/main/src/assets/games/chrono_ark.png" width="40" alt="Chrono Ark"> | **Chrono Ark** | `chrono_ark` | Korean / Chinese / Japanese / Chinese-TW → English | [Chrono Ark guide](Chrono-Ark) |
-| <img src="https://raw.githubusercontent.com/steve1316/steam-workshop-modding-dashboard/main/src/assets/games/wh3.png" width="40" alt="Total War: Warhammer III"> | **Total War: Warhammer III** | `warhammer_3` | Chinese → English | [Warhammer III guide](Total-War-Warhammer-III) |
+| Game | URL slug | Source → Target | Guide |
+| --- | --- | --- | --- |
+| **Chrono Ark** | `chrono_ark` | Korean / Chinese / Japanese / Chinese-TW → English | [Chrono Ark guide](Chrono-Ark) |
+| **Total War: Warhammer III** | `warhammer_3` | Chinese → English | [Warhammer III guide](Total-War-Warhammer-III) |
 
 ## 📖 What each guide covers
 
