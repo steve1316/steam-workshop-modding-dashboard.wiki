@@ -57,7 +57,7 @@ WH3 support is tied to the external **`totalwar-modding`** repository:
 
 ## 📦 Translation mods
 
-A translation mod is your own Workshop item that translates one or more **parent** mods. The mods are registered in `backend/games/total_war_warhammer_3/translation_mods.py`. Each entry has these fields:
+A translation mod is your own Workshop item that translates one or more **parent** mods. The mods are registered in `backend/games/total_war_warhammer_3/translation/mods.py`. Each entry has these fields:
 
 | Field | Meaning |
 | --- | --- |
@@ -86,7 +86,7 @@ The Dashboard lists these as cards with progress, a stale-row segment and a **Ne
 ## 📚 Base glossary from vanilla text
 
 ```bash
-python -m backend.games.total_war_warhammer_3.build_base_glossary --vanilla-root <dir> [--out <path>]
+python -m backend.games.total_war_warhammer_3.translation.base_glossary --vanilla-root <dir> [--out <path>]
 ```
 
 The command reads these extracted vanilla files:
@@ -235,7 +235,7 @@ Runs `steamcmd +workshop_build_item` with a minimal VDF. Only the content and an
 ## 🚧 Current limitations
 
 > [!WARNING]
-> - WH3 translation always uses **Claude**, and runs cannot be cancelled mid-batch.
+> - WH3 translation uses the provider picked in Settings, but Manual mode is Chrono Ark only. Batches are not streamed, so a run cannot be cancelled mid-batch.
 > - The Mod Context panel and the per-mod language overrides are saved, but they are not yet used in WH3 prompts.
 > - The list of translation mods, the Dashboard pack list and the Runner script list are hard-coded. To add an entry, edit the code.
 

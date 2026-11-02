@@ -18,4 +18,4 @@ Welcome! This wiki holds the **per-game guides** for the dashboard. The [README]
 - **Game-only settings** and prerequisites
 
 > [!TIP]
-> Want to add another game? Start with [Adding a New Game](https://github.com/steve1316/steam-workshop-modding-dashboard#-adding-a-new-game) in the README, then add a page for it here.
+> Want to add another game? Start with [Adding a New Game](https://github.com/steve1316/steam-workshop-modding-dashboard#-adding-a-new-game) in the README and the backend side in the [backend guide](https://github.com/steve1316/steam-workshop-modding-dashboard/blob/main/backend/README.md#adding-a-game), then add a page for it here.

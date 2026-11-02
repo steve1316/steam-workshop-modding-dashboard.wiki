@@ -133,9 +133,9 @@ SWMT_WORKSHOP_PATH=C:\path\to\SteamLibrary\steamapps\workshop\content\1188930
 The backend has a CLI for headless Chrono Ark work. Pass `--game <id>` to target a game other than the active one.
 
 ```bash
-python -m backend.main extract --base-game       # Extract base game strings (or --mod <id> / --all-mods)
-python -m backend.main translate --mod <id>      # Translate a mod (--provider claude|openai|deepl, --dry-run)
-python -m backend.main status [--mod <id>]       # Show translation status
-python -m backend.main glossary --show           # Display the glossary (or --build / --add SOURCE ENGLISH)
-python -m backend.main export --mod <id>         # Export translations to CSV
+python -m backend.cli extract --base-game       # Extract base game strings (or --mod <id> / --all-mods)
+python -m backend.cli translate --mod <id>      # Translate a mod (--provider claude|openai|deepl, --dry-run)
+python -m backend.cli status [--mod <id>]       # Show translation status
+python -m backend.cli glossary --show           # Display the glossary (or --build / --add SOURCE ENGLISH)
+python -m backend.cli export --mod <id>         # Write saved translations into the mod's files
 ```
