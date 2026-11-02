@@ -1,1 +1,0 @@
-<sub>📦 [Repository](https://github.com/steve1316/steam-workshop-modding-dashboard) · 🐛 [Issues](https://github.com/steve1316/steam-workshop-modding-dashboard/issues) · 📄 [MIT License](https://github.com/steve1316/steam-workshop-modding-dashboard/blob/main/LICENSE)</sub>
