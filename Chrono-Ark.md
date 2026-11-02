@@ -17,7 +17,6 @@ Chrono Ark support covers **every Workshop mod you have installed**. The dashboa
 - [Sync and export](#-sync-and-export)
 - [History, translation memory and statistics](#-history-translation-memory-and-statistics)
 - [Settings](#-settings)
-- [Prerequisites](#-prerequisites)
 - [CLI](#-cli)
 
 ## ✨ Features
@@ -121,12 +120,6 @@ These are read from `backend/.env` only. They are not on the Settings page.
 SWMT_BASE_GAME_PATH=C:\path\to\SteamLibrary\steamapps\common\Chrono Ark\ChronoArk_Data\StreamingAssets
 SWMT_WORKSHOP_PATH=C:\path\to\SteamLibrary\steamapps\workshop\content\1188930
 ```
-
-## 📋 Prerequisites
-
-- [ ] Chrono Ark installed through Steam
-- [ ] The Workshop mods you want to translate subscribed and downloaded
-- [ ] The two paths above set in `backend/.env`
 
 ## 💻 CLI
 

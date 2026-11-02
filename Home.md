@@ -15,7 +15,7 @@ Welcome! This wiki holds the **per-game guides** for the dashboard. The [README]
 - **How mods are found** and how their strings are extracted
 - **Sync and write-back**: what lands on disk when you press Sync Changes
 - **Game-only features**, such as WH3's staged Translate Names, pack rebuilds and Workshop publishing
-- **Game-only settings** and prerequisites
+- **Game-only settings**
 
 > [!TIP]
 > Want to add another game? Start with [Adding a New Game](https://github.com/steve1316/steam-workshop-modding-dashboard#-adding-a-new-game) in the README and the backend side in the [backend guide](https://github.com/steve1316/steam-workshop-modding-dashboard/blob/main/backend/README.md#adding-a-game), then add a page for it here.

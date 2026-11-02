@@ -22,7 +22,6 @@ Warhammer III support is built around **translation mods**: your own Workshop it
 - [Compatibility packs, Runner and Workshop publishing](#-compatibility-packs-runner-and-workshop-publishing)
 - [Current limitations](#-current-limitations)
 - [Settings](#-settings)
-- [Prerequisites](#-prerequisites)
 
 ## ✨ Features
 
@@ -256,10 +255,3 @@ These can be set on the Settings page or in `backend/.env`:
 SWMT_TW3_HELPER_PATH=C:\path\to\totalwar-modding\helper_scripts
 SWMT_TW3_STEAM_LIBRARY_DRIVE=F:
 ```
-
-## 📋 Prerequisites
-
-- [ ] Total War: Warhammer III installed through Steam
-- [ ] The parent mods subscribed and downloaded
-- [ ] A local checkout of `totalwar-modding`, which provides the helper scripts, `rpfm_cli.exe` and schemas
-- [ ] SteamCMD, only if you want to publish
