@@ -106,12 +106,12 @@ backend/storage/games/chrono_ark/
 
 ## 🔧 Settings
 
-These are read from `backend/.env` only. They are not on the Settings page.
+These are read from `backend/.env` only. They are not on the Settings page, and they have no default. Until they are set, the mod list is empty and base-game extraction is off.
 
-| Variable | Default | Description |
-| --- | --- | --- |
-| `SWMT_BASE_GAME_PATH` | `F:\SteamLibrary\steamapps\common\Chrono Ark\ChronoArk_Data\StreamingAssets` | Base game data |
-| `SWMT_WORKSHOP_PATH` | `F:\SteamLibrary\steamapps\workshop\content\1188930` | Chrono Ark Workshop content |
+| Variable | Description |
+| --- | --- |
+| `SWMT_BASE_GAME_PATH` | Base game data, the `ChronoArk_Data\StreamingAssets` folder |
+| `SWMT_WORKSHOP_PATH` | Chrono Ark Workshop content, `steamapps\workshop\content\1188930` |
 
 `SWMT_GLOSSARY_CATEGORIES` (default `characters,mechanics`) picks which base-glossary categories are sent in prompts. It is listed with the other shared settings in the [README](https://github.com/steve1316/steam-workshop-modding-dashboard#-configuration).
 

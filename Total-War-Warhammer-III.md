@@ -49,7 +49,7 @@ WH3 support is tied to the external **`totalwar-modding`** repository:
 | Folder | Holds |
 | --- | --- |
 | `helper_scripts/` | `rpfm_cli.exe`, the WH3 schemas, generator scripts and the `SUPPORTED_MODS` registry |
-| `warhammer3_mods/` | The translation mods' loose `.loc.tsv` sources |
+| `warhammer3_mods/` | The translation mods' loose `.loc.tsv` sources, found through `SWMT_TW3_TRANSLATION_MODS_PATH` |
 
 > [!IMPORTANT]
 > The backend expects that repo's current layout. Moving its `data/` registries or its `generators` scripts breaks the Supported Mods page and the Runner.
@@ -63,7 +63,7 @@ A translation mod is your own Workshop item that translates one or more **parent
 | `workshop_id` | Your translation mod's Workshop id |
 | `display_name` | Name shown on the dashboard card |
 | `parent_workshop_ids` | A list, so one translation can cover a whole collection |
-| `local_source_dir` | Where your `.loc.tsv` files live |
+| `local_source_dir` | Where your `.loc.tsv` files live, as a folder name under `SWMT_TW3_TRANSLATION_MODS_PATH` |
 | `prefix` | File-name prefix that controls load order |
 
 The Dashboard lists these as cards with progress, a stale-row segment and a **Needs Sync** badge.
@@ -234,8 +234,7 @@ Runs `steamcmd +workshop_build_item` with a minimal VDF. Only the content and an
 ## 🚧 Current limitations
 
 > [!WARNING]
-> - WH3 translation uses the provider picked in Settings, but Manual mode is Chrono Ark only. Batches are not streamed, so a run cannot be cancelled mid-batch.
-> - The Mod Context panel and the per-mod language overrides are saved, but they are not yet used in WH3 prompts.
+> - Manual mode is Chrono Ark only.
 > - The list of translation mods, the Dashboard pack list and the Runner script list are hard-coded. To add an entry, edit the code.
 
 ## 🔧 Settings
@@ -245,6 +244,7 @@ Runs `steamcmd +workshop_build_item` with a minimal VDF. Only the content and an
 | `SWMT_TW3_HELPER_PATH` | | Path to `totalwar-modding/helper_scripts` |
 | `SWMT_TW3_RPFM_CLI_PATH` | | `rpfm_cli.exe`. Defaults to `<helper_scripts>/rpfm_cli.exe`, and the `schemas/` folder must sit next to it. |
 | `SWMT_TW3_STEAM_LIBRARY_DRIVE` | | Drive that holds `SteamLibrary`, e.g. `F:` |
+| `SWMT_TW3_TRANSLATION_MODS_PATH` | | Path to `totalwar-modding/warhammer3_mods`. No translation mods are listed until it is set. |
 | `SWMT_STEAMCMD_PATH` | | `steamcmd.exe`. Leave it empty to disable publishing, or use **Install SteamCMD** in Settings. |
 | `SWMT_STEAM_USERNAME` | | Steam account for publishing (no password stored) |
 
@@ -254,4 +254,5 @@ These can be set on the Settings page or in `backend/.env`:
 # backend/.env
 SWMT_TW3_HELPER_PATH=C:\path\to\totalwar-modding\helper_scripts
 SWMT_TW3_STEAM_LIBRARY_DRIVE=F:
+SWMT_TW3_TRANSLATION_MODS_PATH=C:\path\to\totalwar-modding\warhammer3_mods
 ```
